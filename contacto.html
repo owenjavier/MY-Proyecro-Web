@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | TechZone</title>
+  <meta name="description" content="Contáctanos: teléfono, correo, horario de atención y formulario de contacto de TechZone." />
+  <link rel="stylesheet" href="css/estilos.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== BOTÓN VOLVER ARRIBA ===== -->
+  <button id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== ENCABEZADO / NAVEGACIÓN PRINCIPAL ===== -->
+  <header id="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <img src="img/Logo.jpeg" alt="Logo TechZone">
+        </div>
+        <span class="logo-text">Tech<span class="logo-accent">Zone</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+        <li><a href="servicios.html" class="nav-link">Productos</a></li>
+        <li><a href="galeria.html" class="nav-link">Galería</a></li>
+        <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="contacto.html" class="btn btn-nav">
+          <i class="fas fa-shopping-cart"></i>
+          Comprar
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== ENCABEZADO DE PÁGINA ===== -->
+    <section class="page-hero">
+      <div class="container page-hero-content">
+        <span class="section-tag">Hablemos</span>
+        <h1 class="section-title">¿Tienes alguna pregunta?</h1>
+        <p class="section-desc" style="margin:0 auto;">Nuestro equipo está listo para ayudarte.</p>
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <i class="fas fa-chevron-right"></i>
+          <span>Contacto</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section class="contacto section">
+      <div class="container">
+        <div class="contacto-grid">
+
+          <div class="contacto-info" data-aos>
+            <span class="section-tag">Información</span>
+            <h2 class="section-title left-align">Conversemos<br /><span class="gradient-text">sobre tu próxima compra</span></h2>
+            <p>Nuestro equipo está listo para ayudarte a encontrar el producto perfecto o resolver cualquier duda.</p>
+
+            <div class="info-items">
+              <div class="info-item">
+                <div class="info-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <strong>Teléfono</strong>
+                  <span>(+505) 8511-7836</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <strong>Email</strong>
+                  <span>info@techzone.com</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="fas fa-clock"></i></div>
+                <div>
+                  <strong>Horario</strong>
+                  <span>Lun–Vie 9am–8pm | Sáb 10am–6pm</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Redes sociales -->
+            <div class="social-section">
+              <h4>Síguenos en Redes</h4>
+              <div class="social-icons">
+                <a href="#" class="social-btn fb" aria-label="Facebook">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-btn ig" aria-label="Instagram">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-btn tk" aria-label="TikTok">
+                  <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="#" class="social-btn wa" aria-label="WhatsApp">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contacto-form-wrap" data-aos>
+            <form class="contacto-form" id="contactForm" novalidate>
+              <h3>Envíanos un Mensaje</h3>
+
+              <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <div class="input-wrap">
+                  <i class="fas fa-user"></i>
+                  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+                </div>
+                <span class="form-error" id="errorNombre"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="correo">Correo electrónico</label>
+                <div class="input-wrap">
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required />
+                </div>
+                <span class="form-error" id="errorCorreo"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="telefono">Teléfono (opcional)</label>
+                <div class="input-wrap">
+                  <i class="fas fa-phone"></i>
+                  <input type="tel" id="telefono" name="telefono" placeholder="+505 0000 0000" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="mensaje">Mensaje</label>
+                <div class="input-wrap textarea-wrap">
+                  <i class="fas fa-comment"></i>
+                  <textarea id="mensaje" name="mensaje" rows="4" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                </div>
+                <span class="form-error" id="errorMensaje"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit">
+                <i class="fas fa-paper-plane"></i> Enviar Mensaje
+              </button>
+              <div class="form-success" id="formSuccess">
+                <i class="fas fa-check-circle"></i> ¡Mensaje enviado! Te contactaremos pronto.
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo">
+            <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+            <span class="logo-text">Tech<span class="logo-accent">Zone</span></span>
+          </a>
+          <p>Tu destino definitivo para tecnología de calidad. Productos originales, precios justos y servicio excepcional.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn fb" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn ig" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn tk" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="social-btn wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+            <li><a href="nosotros.html"><i class="fas fa-chevron-right"></i> Nosotros</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Productos</a></li>
+            <li><a href="galeria.html"><i class="fas fa-chevron-right"></i> Galería</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Categorías</h4>
+          <ul>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Laptops</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Smartphones</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Audífonos</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Teclados</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Accesorios</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Soporte</h4>
+          <ul>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Centro de Ayuda</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Política de Envíos</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Garantías</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Devoluciones</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Privacidad</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="footerYear"></span> TechZone. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

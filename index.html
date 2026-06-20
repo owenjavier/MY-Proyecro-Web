@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio | TechZone – Tu Tienda de Tecnología</title>
+  <meta name="description" content="TechZone: laptops, smartphones, audífonos y accesorios tecnológicos originales, con garantía y envíos rápidos." />
+  <link rel="stylesheet" href="css/estilos.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== BOTÓN VOLVER ARRIBA ===== -->
+  <button id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== ENCABEZADO / NAVEGACIÓN PRINCIPAL ===== -->
+  <header id="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <img src="img/Logo.jpeg" alt="Logo TechZone">
+        </div>
+        <span class="logo-text">Tech<span class="logo-accent">Zone</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link active">Inicio</a></li>
+        <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+        <li><a href="servicios.html" class="nav-link">Productos</a></li>
+        <li><a href="galeria.html" class="nav-link">Galería</a></li>
+        <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="contacto.html" class="btn btn-nav">
+          <i class="fas fa-shopping-cart"></i>
+          Comprar
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="hero-particles">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text" data-aos>
+          <span class="hero-badge">
+            <i class="fas fa-star"></i> La mejor tecnología al mejor precio
+          </span>
+          <h1 class="hero-title">
+            El Futuro<br />
+            <span class="gradient-text">Tecnológico</span><br />
+            Está Aquí
+          </h1>
+          <p class="hero-subtitle">
+            Descubre la más amplia selección de laptops, smartphones, audífonos y accesorios.
+            Productos originales, garantía real y envíos rápidos a todo el país.
+          </p>
+          <div class="hero-btns">
+            <a href="servicios.html" class="btn btn-primary">
+              <i class="fas fa-rocket"></i> Ver Productos
+            </a>
+            <a href="contacto.html" class="btn btn-outline">
+              <i class="fas fa-headset"></i> Contáctanos
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>500+</strong>
+              <span>Productos</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <strong>10K+</strong>
+              <span>Clientes</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <strong>5★</strong>
+              <span>Calificación</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-aos>
+          <div class="hero-device">
+            <div class="device-glow"></div>
+            <div class="device-screen">
+              <img src="img/productos ofertas.jfif" alt="Productos en oferta TechZone">
+            </div>
+            <div class="device-ring ring-1"></div>
+            <div class="device-ring ring-2"></div>
+            <div class="device-ring ring-3"></div>
+            <div class="floating-badge badge-1">
+              <i class="fas fa-shield-alt"></i> Garantía
+            </div>
+            <div class="floating-badge badge-2">
+              <i class="fas fa-truck"></i> Envío Gratis
+            </div>
+            <div class="floating-badge badge-3">
+              <i class="fas fa-tag"></i> -30% OFF
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <a href="nosotros.html">
+          <span>Explorar</span>
+          <div class="scroll-icon"><i class="fas fa-chevron-down"></i></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== BENEFICIOS (resumen en Inicio) ===== -->
+    <section class="beneficios section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">¿Por qué elegirnos?</span>
+          <h2 class="section-title">Nuestros Beneficios</h2>
+          <p class="section-desc">Comprando en TechZone tienes todo a tu favor.</p>
+        </div>
+
+        <div class="beneficios-grid">
+
+          <div class="beneficio-card" data-hover data-aos>
+            <div class="ben-icon-wrap">
+              <div class="ben-icon">
+                <i class="fas fa-shield-halved"></i>
+              </div>
+            </div>
+            <h3>Garantía Real</h3>
+            <p>Todos nuestros productos cuentan con garantía oficial del fabricante. Tu inversión está protegida.</p>
+          </div>
+
+          <div class="beneficio-card" data-hover data-aos>
+            <div class="ben-icon-wrap">
+              <div class="ben-icon">
+                <i class="fas fa-truck-fast"></i>
+              </div>
+            </div>
+            <h3>Envíos Rápidos</h3>
+            <p>Recibe tu pedido en 24–48 horas. Seguimiento en tiempo real y embalaje seguro garantizado.</p>
+          </div>
+
+          <div class="beneficio-card" data-hover data-aos>
+            <div class="ben-icon-wrap">
+              <div class="ben-icon">
+                <i class="fas fa-certificate"></i>
+              </div>
+            </div>
+            <h3>Productos Originales</h3>
+            <p>100% auténticos, importados directamente de los fabricantes con certificación oficial.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LLAMADO A LA ACCIÓN ===== -->
+    <section class="promociones section">
+      <div class="promo-bg">
+        <div class="promo-shape shape-1"></div>
+        <div class="promo-shape shape-2"></div>
+      </div>
+      <div class="container">
+        <div class="section-header light" data-aos>
+          <span class="section-tag tag-light">Explora más</span>
+          <h2 class="section-title">¿Listo para encontrar tu próximo equipo?</h2>
+          <p class="section-desc">Conoce nuestro catálogo completo de laptops, smartphones, audífonos y accesorios.</p>
+          <div class="hero-btns" style="justify-content:center; margin-top:24px;">
+            <a href="servicios.html" class="btn btn-primary">
+              <i class="fas fa-th-large"></i> Ver Catálogo
+            </a>
+            <a href="galeria.html" class="btn btn-outline">
+              <i class="fas fa-images"></i> Ver Galería
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo">
+            <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+            <span class="logo-text">Tech<span class="logo-accent">Zone</span></span>
+          </a>
+          <p>Tu destino definitivo para tecnología de calidad. Productos originales, precios justos y servicio excepcional.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn fb" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn ig" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn tk" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="social-btn wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+            <li><a href="nosotros.html"><i class="fas fa-chevron-right"></i> Nosotros</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Productos</a></li>
+            <li><a href="galeria.html"><i class="fas fa-chevron-right"></i> Galería</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Categorías</h4>
+          <ul>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Laptops</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Smartphones</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Audífonos</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Teclados</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Accesorios</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Soporte</h4>
+          <ul>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Centro de Ayuda</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Política de Envíos</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Garantías</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Devoluciones</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Privacidad</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="footerYear"></span> TechZone. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

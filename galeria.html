@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería | TechZone</title>
+  <meta name="description" content="Galería visual de productos TechZone: laptops, smartphones, audífonos y accesorios." />
+  <link rel="stylesheet" href="css/estilos.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== BOTÓN VOLVER ARRIBA ===== -->
+  <button id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== ENCABEZADO / NAVEGACIÓN PRINCIPAL ===== -->
+  <header id="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <img src="img/Logo.jpeg" alt="Logo TechZone">
+        </div>
+        <span class="logo-text">Tech<span class="logo-accent">Zone</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+        <li><a href="servicios.html" class="nav-link">Productos</a></li>
+        <li><a href="galeria.html" class="nav-link active">Galería</a></li>
+        <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="contacto.html" class="btn btn-nav">
+          <i class="fas fa-shopping-cart"></i>
+          Comprar
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== ENCABEZADO DE PÁGINA ===== -->
+    <section class="page-hero">
+      <div class="container page-hero-content">
+        <span class="section-tag">Conoce nuestros equipos</span>
+        <h1 class="section-title">Galería de Productos</h1>
+        <p class="section-desc" style="margin:0 auto;">Un vistazo visual a la tecnología que tenemos para ti.</p>
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <i class="fas fa-chevron-right"></i>
+          <span>Galería</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===== GALERÍA ===== -->
+    <section class="galeria section">
+      <div class="container">
+
+        <!-- Filtros de categoría (reutiliza el mismo sistema que Productos) -->
+        <div class="categoria-tabs" id="categoriaTabs">
+          <button class="cat-btn active" data-cat="todos">
+            <i class="fas fa-th"></i> Todos
+          </button>
+          <button class="cat-btn" data-cat="laptops">
+            <i class="fas fa-laptop"></i> Laptops
+          </button>
+          <button class="cat-btn" data-cat="smartphones">
+            <i class="fas fa-mobile-alt"></i> Smartphones
+          </button>
+          <button class="cat-btn" data-cat="audifonos">
+            <i class="fas fa-headphones"></i> Audífonos
+          </button>
+          <button class="cat-btn" data-cat="accesorios">
+            <i class="fas fa-plug"></i> Accesorios
+          </button>
+        </div>
+
+        <div class="galeria-grid" id="productosGrid">
+
+          <figure class="galeria-item producto-card" data-cat="laptops">
+            <img src="img/ProBook.jfif" alt="ProBook Ultra 15">
+            <figcaption class="galeria-overlay">
+              <h3>ProBook Ultra 15</h3>
+              <span>Laptop</span>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria-item producto-card" data-cat="laptops">
+            <img src="img/X17.jfif" alt="GameForce X17">
+            <figcaption class="galeria-overlay">
+              <h3>GameForce X17</h3>
+              <span>Laptop Gamer</span>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria-item producto-card" data-cat="smartphones">
+            <img src="img/NexPhone.jfif" alt="NexPhone 15 Pro">
+            <figcaption class="galeria-overlay">
+              <h3>NexPhone 15 Pro</h3>
+              <span>Smartphone</span>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria-item producto-card" data-cat="smartphones">
+            <img src="img/SlimAir.jfif" alt="SlimAir Z Fold">
+            <figcaption class="galeria-overlay">
+              <h3>SlimAir Z Fold</h3>
+              <span>Smartphone Plegable</span>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria-item producto-card" data-cat="audifonos">
+            <img src="img/SoundPro.jfif" alt="SoundPro ANC Elite">
+            <figcaption class="galeria-overlay">
+              <h3>SoundPro ANC Elite</h3>
+              <span>Audífonos</span>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria-item producto-card" data-cat="audifonos">
+            <img src="img/BassX.jfif" alt="BassX TWS Pro">
+            <figcaption class="galeria-overlay">
+              <h3>BassX TWS Pro</h3>
+              <span>Audífonos</span>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria-item producto-card" data-cat="accesorios">
+            <img src="img/HubPro.jfif" alt="HubPro 12-en-1 USB-C">
+            <figcaption class="galeria-overlay">
+              <h3>HubPro 12-en-1</h3>
+              <span>Accesorio</span>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria-item producto-card" data-cat="accesorios">
+            <img src="img/PowerBank.jfif" alt="PowerBank Ultra 30,000">
+            <figcaption class="galeria-overlay">
+              <h3>PowerBank Ultra 30,000</h3>
+              <span>Accesorio</span>
+            </figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo">
+            <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+            <span class="logo-text">Tech<span class="logo-accent">Zone</span></span>
+          </a>
+          <p>Tu destino definitivo para tecnología de calidad. Productos originales, precios justos y servicio excepcional.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn fb" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn ig" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn tk" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="social-btn wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+            <li><a href="nosotros.html"><i class="fas fa-chevron-right"></i> Nosotros</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Productos</a></li>
+            <li><a href="galeria.html"><i class="fas fa-chevron-right"></i> Galería</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Categorías</h4>
+          <ul>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Laptops</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Smartphones</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Audífonos</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Teclados</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Accesorios</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Soporte</h4>
+          <ul>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Centro de Ayuda</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Política de Envíos</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Garantías</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Devoluciones</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Privacidad</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="footerYear"></span> TechZone. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

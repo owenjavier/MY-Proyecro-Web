@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos | TechZone</title>
+  <meta name="description" content="Catálogo de laptops, smartphones, audífonos, teclados, mouse y accesorios. Promociones y combos especiales." />
+  <link rel="stylesheet" href="css/estilos.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== BOTÓN VOLVER ARRIBA ===== -->
+  <button id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== ENCABEZADO / NAVEGACIÓN PRINCIPAL ===== -->
+  <header id="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <img src="img/Logo.jpeg" alt="Logo TechZone">
+        </div>
+        <span class="logo-text">Tech<span class="logo-accent">Zone</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+        <li><a href="servicios.html" class="nav-link active">Productos</a></li>
+        <li><a href="galeria.html" class="nav-link">Galería</a></li>
+        <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="contacto.html" class="btn btn-nav">
+          <i class="fas fa-shopping-cart"></i>
+          Comprar
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== ENCABEZADO DE PÁGINA ===== -->
+    <section class="page-hero">
+      <div class="container page-hero-content">
+        <span class="section-tag">Catálogo</span>
+        <h1 class="section-title">Nuestros Productos</h1>
+        <p class="section-desc" style="margin:0 auto;">Tecnología de punta para cada necesidad y presupuesto.</p>
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <i class="fas fa-chevron-right"></i>
+          <span>Productos</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCTOS ===== -->
+    <section class="productos section">
+      <div class="container">
+
+        <!-- Filtros de categoría -->
+        <div class="categoria-tabs" id="categoriaTabs">
+          <button class="cat-btn active" data-cat="todos">
+            <i class="fas fa-th"></i> Todos
+          </button>
+          <button class="cat-btn" data-cat="laptops">
+            <i class="fas fa-laptop"></i> Laptops
+          </button>
+          <button class="cat-btn" data-cat="smartphones">
+            <i class="fas fa-mobile-alt"></i> Smartphones
+          </button>
+          <button class="cat-btn" data-cat="audifonos">
+            <i class="fas fa-headphones"></i> Audífonos
+          </button>
+          <button class="cat-btn" data-cat="teclados">
+            <i class="fas fa-keyboard"></i> Teclados
+          </button>
+          <button class="cat-btn" data-cat="mouse">
+            <i class="fas fa-computer-mouse"></i> Mouse
+          </button>
+          <button class="cat-btn" data-cat="accesorios">
+            <i class="fas fa-plug"></i> Accesorios
+          </button>
+        </div>
+
+        <!-- Grid de productos -->
+        <div class="productos-grid" id="productosGrid">
+
+          <!-- LAPTOPS -->
+          <article class="producto-card" data-cat="laptops">
+            <div class="producto-img">
+              <div class="producto-img-inner lap-img">
+                <img src="img/ProBook.jfif" alt="ProBook Ultra 15">
+              </div>
+              <span class="producto-badge badge-new">Nuevo</span>
+            </div>
+            <div class="producto-info">
+              <span class="producto-cat">Laptop</span>
+              <h3>ProBook Ultra 15</h3>
+              <p>Intel Core i7, 16GB RAM, SSD 512GB, pantalla FHD IPS. Ideal para trabajo y diseño.</p>
+              <div class="producto-footer">
+                <div class="producto-precio">
+                  <span class="precio-old">$1,299</span>
+                  <span class="precio-new">$1,099</span>
+                </div>
+                <a href="contacto.html" class="btn-info">Más info <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto-card" data-cat="laptops">
+            <div class="producto-img">
+              <div class="producto-img-inner lap2-img">
+                <img src="img/X17.jfif" alt="GameForce X17">
+              </div>
+            </div>
+            <div class="producto-info">
+              <span class="producto-cat">Laptop</span>
+              <h3>GameForce X17</h3>
+              <p>Ryzen 9, RTX 4070, 32GB RAM, SSD 1TB NVMe. La bestia del gaming.</p>
+              <div class="producto-footer">
+                <div class="producto-precio">
+                  <span class="precio-new">$2,199</span>
+                </div>
+                <a href="contacto.html" class="btn-info">Más info <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SMARTPHONES -->
+          <article class="producto-card" data-cat="smartphones">
+            <div class="producto-img">
+              <div class="producto-img-inner phone-img">
+                <img src="img/NexPhone.jfif" alt="NexPhone 15 Pro">
+              </div>
+              <span class="producto-badge badge-hot">Hot</span>
+            </div>
+            <div class="producto-info">
+              <span class="producto-cat">Smartphone</span>
+              <h3>NexPhone 15 Pro</h3>
+              <p>Pantalla AMOLED 6.7", cámara 200MP, batería 5000mAh, 5G. Fotografía profesional.</p>
+              <div class="producto-footer">
+                <div class="producto-precio">
+                  <span class="precio-old">$899</span>
+                  <span class="precio-new">$749</span>
+                </div>
+                <a href="contacto.html" class="btn-info">Más info <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto-card" data-cat="smartphones">
+            <div class="producto-img">
+              <div class="producto-img-inner phone2-img">
+                <img src="img/SlimAir.jfif" alt="SlimAir Z Fold">
+              </div>
+            </div>
+            <div class="producto-info">
+              <span class="producto-cat">Smartphone</span>
+              <h3>SlimAir Z Fold</h3>
+              <p>Pantalla plegable 7.6", Snapdragon 8 Gen 3, 12GB RAM, diseño premium.</p>
+              <div class="producto-footer">
+                <div class="producto-precio">
+                  <span class="precio-new">$1,499</span>
+                </div>
+                <a href="contacto.html" class="btn-info">Más info <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AUDÍFONOS -->
+          <article class="producto-card" data-cat="audifonos">
+            <div class="producto-img">
+              <div class="producto-img-inner aud-img">
+                <img src="img/SoundPro.jfif" alt="SoundPro ANC Elite">
+              </div>
+              <span class="producto-badge badge-sale">-25%</span>
+            </div>
+            <div class="producto-info">
+              <span class="producto-cat">Audífonos</span>
+              <h3>SoundPro ANC Elite</h3>
+              <p>Cancelación activa de ruido, 40h batería, Bluetooth 5.3, sonido Hi-Fi premium.</p>
+              <div class="producto-footer">
+                <div class="producto-precio">
+                  <span class="precio-old">$399</span>
+                  <span class="precio-new">$299</span>
+                </div>
+                <a href="contacto.html" class="btn-info">Más info <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto-card" data-cat="audifonos">
+            <div class="producto-img">
+              <div class="producto-img-inner aud2-img">
+                <img src="img/BassX.jfif" alt="BassX TWS Pro">
+              </div>
+            </div>
+            <div class="producto-info">
+              <span class="producto-cat">Audífonos</span>
+              <h3>BassX TWS Pro</h3>
+              <p>Auriculares inalámbricos True Wireless, graves potentes, resistentes al agua IPX5.</p>
+              <div class="producto-footer">
+                <div class="producto-precio">
+                  <span class="precio-new">$129</span>
+                </div>
+                <a href="contacto.html" class="btn-info">Más info <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- TECLADOS -->
+          <article class="producto-card" data-cat="teclados">
+            <div class="producto-img">
+              <div class="producto-img-inner tec-img">
+                <img src="img/MechStrike.jfif" alt="MechStrike RGB K75">
+              </div>
+              <span class="producto-badge badge-new">RGB</span>
+            </div>
+            <div class="producto-info">
+              <span class="producto-cat">Teclado</span>
+              <h3>MechStrike RGB K75</h3>
+              <p>Teclado mecánico TKL, switches rojos, retroiluminación RGB personalizable.</p>
+              <div class="producto-footer">
+                <div class="producto-precio">
+                  <span class="precio-new">$149</span>
+                </div>
+                <a href="contacto.html" class="btn-info">Más info <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- MOUSE -->
+          <article class="producto-card" data-cat="mouse">
+            <div class="producto-img">
+              <div class="producto-img-inner mou-img">
+                <img src="img/PrecisionX.jfif" alt="PrecisionX Gaming Pro">
+              </div>
+            </div>
+            <div class="producto-info">
+              <span class="producto-cat">Mouse</span>
+              <h3>PrecisionX Gaming Pro</h3>
+              <p>25,600 DPI, 8 botones programables, RGB, sensor óptico de alta precisión.</p>
+              <div class="producto-footer">
+                <div class="producto-precio">
+                  <span class="precio-old">$89</span>
+                  <span class="precio-new">$69</span>
+                </div>
+                <a href="contacto.html" class="btn-info">Más info <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ACCESORIOS -->
+          <article class="producto-card" data-cat="accesorios">
+            <div class="producto-img">
+              <div class="producto-img-inner acc-img">
+                <img src="img/HubPro.jfif" alt="HubPro 12-en-1 USB-C">
+              </div>
+              <span class="producto-badge badge-hot">Popular</span>
+            </div>
+            <div class="producto-info">
+              <span class="producto-cat">Accesorio</span>
+              <h3>HubPro 12-en-1 USB-C</h3>
+              <p>Hub multipuerto USB-C: HDMI 4K, USB 3.0 ×4, SD, PD 100W, Ethernet.</p>
+              <div class="producto-footer">
+                <div class="producto-precio">
+                  <span class="precio-new">$79</span>
+                </div>
+                <a href="contacto.html" class="btn-info">Más info <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto-card" data-cat="accesorios">
+            <div class="producto-img">
+              <div class="producto-img-inner acc2-img">
+                <img src="img/PowerBank.jfif" alt="PowerBank Ultra 30,000">
+              </div>
+            </div>
+            <div class="producto-info">
+              <span class="producto-cat">Accesorio</span>
+              <h3>PowerBank Ultra 30,000</h3>
+              <p>Carga rápida 65W, pantalla LED, 3 salidas simultáneas, compatible con laptops.</p>
+              <div class="producto-footer">
+                <div class="producto-precio">
+                  <span class="precio-old">$89</span>
+                  <span class="precio-new">$65</span>
+                </div>
+                <a href="contacto.html" class="btn-info">Más info <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- fin productos-grid -->
+      </div>
+    </section>
+
+    <!-- ===== PROMOCIONES ===== -->
+    <section id="promociones" class="promociones section">
+      <div class="promo-bg">
+        <div class="promo-shape shape-1"></div>
+        <div class="promo-shape shape-2"></div>
+      </div>
+      <div class="container">
+        <div class="section-header light">
+          <span class="section-tag tag-light">Ofertas Especiales</span>
+          <h2 class="section-title">Promociones del Mes</h2>
+          <p class="section-desc">Descuentos increíbles por tiempo limitado. ¡No te los pierdas!</p>
+        </div>
+
+        <!-- Countdown timer -->
+        <div class="promo-countdown">
+          <span class="countdown-label"><i class="fas fa-fire"></i> La oferta termina en:</span>
+          <div class="countdown-timer">
+            <div class="count-unit"><span id="countHours">23</span><small>Horas</small></div>
+            <div class="count-sep">:</div>
+            <div class="count-unit"><span id="countMins">47</span><small>Min</small></div>
+            <div class="count-sep">:</div>
+            <div class="count-unit"><span id="countSecs">12</span><small>Seg</small></div>
+          </div>
+        </div>
+
+        <div class="promo-grid">
+
+          <div class="promo-card promo-main">
+            <div class="promo-icon"><i class="fas fa-laptop"></i></div>
+            <span class="promo-tag">Oferta Especial</span>
+            <h3>Laptop + Mouse + Mochila</h3>
+            <p>Combo completo para trabajo o estudio. Todo lo que necesitas en un solo paquete.</p>
+            <div class="promo-prices">
+              <span class="promo-original">$1,450</span>
+              <span class="promo-actual">$999</span>
+            </div>
+            <div class="promo-discount">Ahorras $451 (31% OFF)</div>
+            <a href="contacto.html" class="btn btn-promo">
+              <i class="fas fa-bolt"></i> Aprovechar Oferta
+            </a>
+          </div>
+
+          <div class="promo-card">
+            <div class="promo-icon small-icon"><i class="fas fa-mobile-alt"></i></div>
+            <span class="promo-tag">Flash Sale</span>
+            <h3>Smartphone + Audífonos TWS</h3>
+            <p>El dúo perfecto para tu día a día. Sonido + conectividad en combo.</p>
+            <div class="promo-prices">
+              <span class="promo-original">$879</span>
+              <span class="promo-actual">$649</span>
+            </div>
+            <div class="promo-discount">26% de descuento</div>
+            <a href="contacto.html" class="btn btn-promo-outline">Ver Combo</a>
+          </div>
+
+          <div class="promo-card">
+            <div class="promo-icon small-icon"><i class="fas fa-gamepad"></i></div>
+            <span class="promo-tag">Gamer Pack</span>
+            <h3>Setup Gamer Completo</h3>
+            <p>Teclado RGB + Mouse Gaming + Mousepad XL. El setup que siempre soñaste.</p>
+            <div class="promo-prices">
+              <span class="promo-original">$350</span>
+              <span class="promo-actual">$219</span>
+            </div>
+            <div class="promo-discount">37% de descuento</div>
+            <a href="contacto.html" class="btn btn-promo-outline">Ver Combo</a>
+          </div>
+
+          <div class="promo-card promo-destacado">
+            <i class="fas fa-star promo-star"></i>
+            <span class="promo-tag">Producto Destacado</span>
+            <h3>MacBook Pro M3 — Reacondicionado Certificado</h3>
+            <p>Como nuevo, con garantía de 12 meses. La potencia de Apple a un precio accesible.</p>
+            <div class="promo-prices">
+              <span class="promo-original">$2,199</span>
+              <span class="promo-actual">$1,499</span>
+            </div>
+            <div class="promo-discount">32% de descuento</div>
+            <a href="contacto.html" class="btn btn-promo">Lo Quiero</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo">
+            <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+            <span class="logo-text">Tech<span class="logo-accent">Zone</span></span>
+          </a>
+          <p>Tu destino definitivo para tecnología de calidad. Productos originales, precios justos y servicio excepcional.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn fb" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn ig" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn tk" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="social-btn wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+            <li><a href="nosotros.html"><i class="fas fa-chevron-right"></i> Nosotros</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Productos</a></li>
+            <li><a href="galeria.html"><i class="fas fa-chevron-right"></i> Galería</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Categorías</h4>
+          <ul>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Laptops</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Smartphones</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Audífonos</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Teclados</a></li>
+            <li><a href="servicios.html"><i class="fas fa-chevron-right"></i> Accesorios</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Soporte</h4>
+          <ul>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Centro de Ayuda</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Política de Envíos</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Garantías</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Devoluciones</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Privacidad</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="footerYear"></span> TechZone. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
